@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h2{
+    background-color: #9E9E9E;
+    font-size: 40px;  
+    border-top: 2px solid #525252;
+    border-right: none;
+    border-bottom: 2px solid #525252;
+    border-left: none;
+    padding: 0px 0px 0px 300px;
+}
+
+.mc{
+    display: flex;
+    background-color: #DBDBDB;
+    border: 8px solid #DBDBDB;
+}
+
+.mcContent{
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    padding: 0px 20px 0px 20px;
+    p:nth-of-type(1){
+        font-size: 30px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+
+.mcimages{
+    display: flex;
+    border: 10px inset;
+}
