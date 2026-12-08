@@ -1,24 +1,58 @@
 *{
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
 }
-h2{
-    background-color: #9E9E9E;
-    font-size: 40px;  
-    border-top: 2px solid #525252;
-    border-right: none;
-    border-bottom: 2px solid #525252;
-    border-left: none;
-    padding: 0px 0px 0px 300px;
+.Home{
+    display: flex;
+    flex-direction: column;
+}
+
+.HomeNavigation{
+    display: flex;
+    background-color: #DBDBDB;
+    a:nth-of-type(1){
+        border: 5px double #525252;
+        width: 150px;
+        padding: 0px 0px 0px 15px;
+        font-size: 30px;
+        text-decoration: none;
+        color: black;
+    }
+    a:nth-of-type(2){
+        border: 5px double #525252;
+        width: 150px;
+        padding: 0px 0px 0px 15px;
+        font-size: 30px;
+        text-decoration: none;
+        color: black;
+    }
+}
+.HomeNavigation a:hover {
+    text-decoration: underline;
+    color: blueviolet;
+}
+
+h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #313131;
+    font-size: 40px;
+    padding: 10px 0px 10px 0px;
+    color: #DBDBDB; 
+    text-shadow: 3px 3px 3px #0e0e0e;
 }
 
 .mc{
     display: flex;
     background-color: #DBDBDB;
     border: 8px solid #DBDBDB;
+    padding: 20px 0px 0px 0px;
 }
 
 .mcContent{
+    text-shadow: 2px 2px 2px #b6b6b6;
     flex-direction: column;
     gap: 10px;
     font-size: 20px;
